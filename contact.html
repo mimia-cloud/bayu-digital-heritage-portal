@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>BAYU | Sabah Heritage Portal</title>
+
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="header-left">
+        <img src="images/Logo.png" alt="BAYU Logo">
+
+        <div class="brand-text">
+            <h1>BAYU</h1>
+            <p>Sabah Heritage Portal</p>
+        </div>
+    </div>
+
+    <div class="menu-toggle">☰</div>
+
+    <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Sabah</a>
+    <a href="services.html">Explore Sabah</a>
+    <a href="eresources.html">Digital Resources</a>
+    <a href="news.html">Events & Updates</a>
+    <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+</header>
+
+<section class="contact-page">
+
+    <h2>Contact Us</h2>
+
+    <p class="contact-intro">
+        Get in touch with BAYU Sabah Heritage Portal for inquiries, feedback, or collaboration requests.
+    </p>
+
+    <div class="contact-card">
+
+        <form class="contact-form">
+
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-content">
+        <h3>BAYU</h3>
+        <p>Sabah Digital Heritage Information Portal</p>
+
+        <p>Email: info@bayuportal.my | Phone: +60 12-345 6789</p>
+
+        <p class="copyright">
+            © 2026 BAYU. All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+
+<script>
+window.addEventListener("load", function () {
+
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+
+    console.log("toggle found:", toggle);
+    console.log("nav found:", nav);
+
+    if (toggle && nav) {
+        toggle.onclick = function () {
+            console.log("menu clicked");
+            nav.classList.toggle('active');
+        };
+    }
+
+});
+</script>
+
+</body>
+</html>

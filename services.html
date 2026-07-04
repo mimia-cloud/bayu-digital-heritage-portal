@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>BAYU | Sabah Heritage Portal</title>
+
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="header-left">
+        <img src="images/Logo.png" alt="BAYU Logo">
+
+        <div class="brand-text">
+            <h1>BAYU</h1>
+            <p>Sabah Heritage Portal</p>
+        </div>
+    </div>
+
+    <div class="menu-toggle">☰</div>
+
+    <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Sabah</a>
+    <a href="services.html" class="active">Explore Sabah</a>
+    <a href="eresources.html">Digital Resources</a>
+    <a href="news.html">Events & Updates</a>
+    <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+<section class="services-page">
+
+    <h2>Explore Sabah</h2>
+
+    <p class="about-intro">
+        Discover the natural wonders, cultural heritage, and iconic destinations of Sabah through selected highlights.
+    </p>
+    <div class="featured-explore">
+
+        <div class="featured-text">
+
+            <h3>📍 Discover Sabah’s Highlights</h3>
+            <p>
+               From mountain peaks to tropical islands and rich cultural heritage,
+               explore the most iconic destinations across Sabah.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="category-banner">
+        <img src="images/Mountain.jpg" alt="Nature & Highlands">
+    </div>
+
+    <h3 class="explore-title">🏔️ Nature & Highlands</h3>
+
+    <div class="service-grid">
+
+        <div class="service-box">
+            <h3>Mount Kinabalu</h3>
+            <p>Malaysia’s highest peak and a UNESCO World Heritage Site.</p>
+        </div>
+
+        <div class="service-box">
+           <h3>Crocker Range</h3>
+           <p>One of Sabah’s largest mountain ranges with rich biodiversity.</p>
+        </div>
+
+    </div>
+
+    <div class="category-banner">
+        <img src="images/Islands.jpg" alt="Islands & Beaches">
+    </div>
+
+    <h3 class="explore-title">🏝️ Islands & Beaches</h3>
+
+    <div class="service-grid">
+
+        <div class="service-box">
+           <h3>Sipadan Island</h3>
+           <p>One of the world’s top diving destinations.</p>
+        </div>
+
+        <div class="service-box">
+           <h3>Manukan Island</h3>
+           <p>Popular island near Kota Kinabalu with beaches and coral reefs.</p>
+        </div>
+
+    </div>
+
+    <div class="category-banner">
+        <img src="images/Wildlife.jpg" alt="Wildlife & Rainforest">
+    </div>
+
+    <h3 class="explore-title">🌳 Wildlife & Rainforest</h3>
+
+    <div class="service-grid">
+
+        <div class="service-box">
+           <h3>Kinabatangan River</h3>
+           <p>Home to orangutans and pygmy elephants.</p>
+        </div>
+
+        <div class="service-box">
+          <h3>Sepilok Rehabilitation Centre</h3>
+          <p>Famous orangutan conservation centre in Sabah.</p>
+        </div>
+
+    </div>
+
+    <div class="category-banner">
+        <img src="images/KDCA.jpg" alt="Culture & Heritage">
+    </div>
+
+    <h3 class="explore-title">🏘️ Culture & Heritage</h3>
+
+    <div class="service-grid">
+
+        <div class="service-box">
+          <h3>Mari Mari Cultural Village</h3>
+          <p>Traditional Sabah ethnic experience.</p>
+        </div>
+
+        <div class="service-box">
+          <h3>KDCA Cultural Centre</h3>
+          <p>Home of the Kaamatan Festival and a key site for Kadazan-Dusun cultural heritage and events in Sabah.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-content">
+        <h3>BAYU</h3>
+        <p>Sabah Digital Heritage Information Portal</p>
+
+        <p>Email: info@bayuportal.my | Phone: +60 12-345 6789</p>
+
+        <p class="copyright">
+            © 2026 BAYU. All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+
+<script>
+window.addEventListener("load", function () {
+
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+
+    console.log("toggle found:", toggle);
+    console.log("nav found:", nav);
+
+    if (toggle && nav) {
+        toggle.onclick = function () {
+            console.log("menu clicked");
+            nav.classList.toggle('active');
+        };
+    }
+
+});
+</script> 
+
+</body>
+</html>

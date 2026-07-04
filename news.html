@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAYU | Sabah Heritage Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="header-left">
+        <img src="images/Logo.png" alt="BAYU Logo">
+
+        <div class="brand-text">
+            <h1>BAYU</h1>
+            <p>Sabah Heritage Portal</p>
+        </div>
+    </div>
+
+    <div class="menu-toggle">☰</div>
+
+    <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Sabah</a>
+    <a href="services.html">Explore Sabah</a>
+    <a href="eresources.html">Digital Resources</a>
+    <a href="news.html" class="active">Events & Updates</a>
+    <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+<section class="news-page">
+
+    <h2>Events & Updates</h2>
+
+    <p class="about-intro">
+        Stay informed about cultural celebrations, heritage initiatives, conservation efforts, and tourism developments across Sabah.
+    </p>
+
+    <!-- FEATURED NEWS (OUTSIDE GRID) -->
+    <div class="featured-news">
+
+        <div class="featured-news-text">
+            <h3>👑 Unduk Ngadau Kaamatan 2026</h3>
+
+            <p>
+                Gelvia Vanessa Jenny of Papar was crowned Unduk Ngadau Kaamatan 2026 during the state-level celebration, highlighting Sabah's rich cultural heritage and the significance of the Huminodun tradition.
+            </p>
+
+            <a href="https://www.astroawani.com/berita-malaysia/wakil-papar-gelvia-vanessa-dinobat-sebagai-unduk-ngadau-kaamatan-2026" target="_blank">
+                Read Full Article →
+            </a>
+        </div>
+
+        <img src="images/UndukNgadau.jpg" alt="Unduk Ngadau Kaamatan 2026">
+
+    </div>
+
+    <!-- SECTION TITLE (OUTSIDE GRID) -->
+    <h3 class="news-title">Recent Updates</h3>
+
+    <!-- GRID ONLY FOR CARDS -->
+    <div class="news-grid">
+
+        <div class="news-box">
+            <h3>🎉 Pesta Kaamatan Celebrations</h3>
+            <p>
+                Annual Kaamatan celebrations continue to promote Sabah's cultural traditions and community heritage across the state.
+            </p>
+        </div>
+
+        <div class="news-box">
+            <h3>🌿 Conservation Initiatives</h3>
+            <p>
+                Ongoing conservation efforts aim to protect Sabah's biodiversity, wildlife habitats, and natural heritage areas.
+            </p>
+        </div>
+
+        <div class="news-box">
+            <h3>🏝️ Tourism & Heritage Promotion</h3>
+            <p>
+                Tourism campaigns and cultural programs continue to showcase Sabah's destinations and local communities.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-content">
+        <h3>BAYU</h3>
+        <p>Sabah Digital Heritage Information Portal</p>
+
+        <p>Email: info@bayuportal.my | Phone: +60 12-345 6789</p>
+
+        <p class="copyright">
+            © 2026 BAYU. All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+
+<script>
+window.addEventListener("load", function () {
+
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+
+    console.log("toggle found:", toggle);
+    console.log("nav found:", nav);
+
+    if (toggle && nav) {
+        toggle.onclick = function () {
+            console.log("menu clicked");
+            nav.classList.toggle('active');
+        };
+    }
+
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAYU | Sabah Heritage Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="header-left">
+        <img src="images/Logo.png" alt="BAYU Logo">
+
+        <div class="brand-text">
+            <h1>BAYU</h1>
+            <p>Sabah Heritage Portal</p>
+        </div>
+    </div>
+
+    <div class="menu-toggle">☰</div>
+
+    <nav class="nav">
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About Sabah</a>
+    <a href="services.html">Explore Sabah</a>
+    <a href="eresources.html">Digital Resources</a>
+    <a href="news.html">Events & Updates</a>
+    <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+        
+        <h2>Welcome to BAYU</h2>
+
+        <p class="hero-subtitle">
+            Sabah Digital Heritage Information Portal
+        </p>
+
+        <p class="hero-description">
+            Discover Sabah's history, culture, heritage, attractions, and natural wonders through a simple and accessible digital platform.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="about.html" class="explore-btn">About Sabah</a>
+            <a href="services.html" class="explore-btn">Explore Sabah</a>
+        </div>
+
+    <div class="scroll-hint">
+    ↓ Scroll to explore Sabah highlights
+    </div>
+
+    </div>
+
+</section>
+  
+<!-- ANNOUNCEMENTS -->
+<section class="announcements">
+
+    <h2>Sabah Highlights</h2>
+
+    <div class="announce-container">
+
+     <div class="announce-card">
+     <h3>🏔️ Mount Kinabalu</h3>
+     <p>Highest mountain in Malaysia and a UNESCO World Heritage Site.</p>
+     </div>
+
+     <div class="announce-card">
+     <h3>🌿 Cultural Diversity</h3>
+     <p>Sabah is home to more than 30 ethnic groups and languages.</p>
+     </div>
+
+     <div class="announce-card">
+     <h3>🌏 Biodiversity Region</h3>
+     <p>One of the richest ecosystems in Southeast Asia.</p>
+     </div>
+
+    </div>
+
+</section>
+
+<!-- QUICK LIBRARY INFO -->
+<section class="quick-info">
+
+    <h2>Quick Facts About Sabah</h2>
+
+    <div class="facts-container">
+
+    <div class="fact-card">
+        🌏<br>
+        Located in Northern Borneo
+    </div>
+
+    <div class="fact-card">
+        🏔️<br>
+        Home of Mount Kinabalu
+    </div>
+
+    <div class="fact-card">
+        🐒<br>
+        Rich Wildlife & Rainforests
+    </div>
+
+    <div class="fact-card">
+        🎭<br>
+        Cultural Diversity (30+ Ethnic Groups)
+    </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-content">
+        <h3>BAYU</h3>
+        <p>Sabah Digital Heritage Information Portal</p>
+
+        <p>Email: info@bayuportal.my | Phone: +60 12-345 6789</p>
+
+        <p class="copyright">
+            © 2026 BAYU. All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+
+<script>
+window.addEventListener("load", function () {
+
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+
+    console.log("toggle found:", toggle);
+    console.log("nav found:", nav);
+
+    if (toggle && nav) {
+        toggle.onclick = function () {
+            console.log("menu clicked");
+            nav.classList.toggle('active');
+        };
+    }
+
+});
+</script>
